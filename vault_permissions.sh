@@ -10,7 +10,7 @@ if [ ! -d "$VAULT" ]; then
 fi 
 
 #move into the directory so that files can be worked on
-cd ~/secure_vault 
+cd secure_vault 
 
 #Defining the function to handle the logic for each file
 update_file_perm() {

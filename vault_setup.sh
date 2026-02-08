@@ -12,4 +12,4 @@ echo "Welcome to the logs.txt file" > secure_vault/logs.txt
 echo "Success! The closet directory and files have been created."
 
 #listing the files in long format after their creation
-ls -l my_closet
+ls -l secure_vault

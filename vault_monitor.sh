@@ -1,7 +1,7 @@
 #!/bin/bash
 
 #define the vault path
-VAULT_DIR="$HOME/secure_vault"
+VAULT_DIR="/Secure_vault"
 REPORT="$VAULT_DIR/vault_report.txt"
 
 #start the report with a clear header

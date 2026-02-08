@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Change directory to ensure we are in the vault
-cd ~/secure_vault || { echo "Error: Vault not found"; exit 1; }
+cd secure_vault || { echo "Error: Vault not found"; exit 1; }
 
 while true; do
     echo "--- VAULT OPERATIONS MENU ---"
@@ -49,3 +49,12 @@ while true; do
             echo "Exiting Vault Operations. Goodbye!"
             break
             ;;
+
+	    *)
+            # This handles any input that isn't 1, 2, 3, 4, or 5
+            echo "Invalid option. Please try again."
+            ;;
+    esac
+done
+
+echo "Program terminated successfully."
